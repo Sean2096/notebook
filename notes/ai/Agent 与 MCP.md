@@ -4,7 +4,7 @@ tags:
 type: concept
 domain: AI
 topic: Agent
-status: 已理解 # 学习中 / 已理解 / 已考核 / 需复习
+status: 学习中 # 学习中 / 已理解 / 已考核 / 需复习
 created: 2026-09-10
 source: ""
 ---
@@ -123,6 +123,8 @@ flowchart LR
 - 2026-09-22：首轮能讲清 Agent 多步链路和 MCP 的标准化价值；二轮已修正：工具结果是结构化 tool result，不是简单拼 prompt；stdio 模式不能用 console.log 的核心原因是 stdout 被 JSON-RPC 协议占用，而不是 worker 或进程不同。
 
 ## 费曼验收
-- [x] 不看笔记能给外行讲清楚（2026-09-10 首次复述全部通过）
-- [x] 能徒手写出最小可运行 demo（2026-09-22 完成 demo 03：多工具 Agent + MCP calculator）
+> 新版课程于 2026-10-22 重置进度；括号内旧日期仅作历史证据，勾选状态需重新验收。
+
+- [ ] 不看笔记能给外行讲清楚（2026-09-10 首次复述全部通过）
+- [ ] 能徒手写出最小可运行 demo（2026-09-22 完成 demo 03：多工具 Agent + MCP calculator）
 - [ ] 模拟面试中能答出追问
