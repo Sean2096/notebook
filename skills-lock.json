@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "skills": {
+    "chinese-novelist": {
+      "source": "PenglongHuang/chinese-novelist-skill",
+      "commit": "3357582d95de9614aace7e16bc732e0ce822bb6a",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "06ffb9d7924b43c3462106ddbf24e7b45f2c225d76658b7ae443565bee09763a",
+      "installMode": "copy"
+    },
+    "novel-revision": {
+      "source": "jwynia/agent-skills",
+      "commit": "e02ec7e226a6e4f8419fd3b88a1d8e472d421b32",
+      "sourceType": "github",
+      "skillPath": "skills/creative/fiction/structure/novel-revision/SKILL.md",
+      "computedHash": "99cdacabdcef41eb2419811a893670b48f5a620135a92dc0538b9add55f09491",
+      "installMode": "copy"
+    },
+    "novel-writer-cn": {
+      "source": "YangsonHung/awesome-agent-skills",
+      "commit": "13b71a6526171556f4dc21abc02152c90f598f8a",
+      "sourceType": "github",
+      "skillPath": "skills/zh-cn/novel-writer-cn/SKILL.md",
+      "computedHash": "9e6b5757c52e2071bd0116164e9199a6d75fc104b93ee4fbe6c995dfcab5c8a8",
+      "installMode": "copy"
+    }
+  }
+}
